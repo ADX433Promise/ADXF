@@ -1,0 +1,7 @@
+node_modules/
+uploads/*
+!uploads/.gitkeep
+data/files.json
+.env
+temp_uploads/*
+!temp_uploads/.gitkeep
